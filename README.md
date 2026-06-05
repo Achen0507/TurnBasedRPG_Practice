@@ -41,14 +41,18 @@
 
 ## 截图
 
-| 游戏界面 | 法术释放 | 物品使用 |
-|:---:|:---:|:---:|
-| ![game](Screenshots/game.png) | ![skill](Screenshots/skill.png) | ![item](Screenshots/item.png) |
-
-| 迷宫场景 | 对话系统 | 战斗指令 |
-|:---:|:---:|:---:|
-| ![migong](Screenshots/migong.png) | ![dialogue](Screenshots/dialogue.png) | ![command](Screenshots/commad.png) |
-
-| 宝箱系统 | 商店系统 |
+| 游戏界面 | 迷宫场景 |
 |:---:|:---:|
-| ![chest](Screenshots/chest.png) | ![shop](Screenshots/shop.png) |
+| ![game](Screenshots/game.png) | ![migong](Screenshots/migong.png) |
+
+| 法术释放 | 物品使用 |
+|:---:|:---:|
+| ![skill](Screenshots/skill.png) | ![item](Screenshots/item.png) |
+
+| 战斗指令 | 宝箱系统 |
+|:---:|:---:|
+| ![command](Screenshots/commad.png) | ![chest](Screenshots/chest.png) |
+
+| 对话系统 | 商店系统 |
+|:---:|:---:|
+| ![dialogue](Screenshots/dialogue.png) | ![shop](Screenshots/shop.png) |
