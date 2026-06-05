@@ -1,0 +1,15 @@
+namespace Battle {
+
+    /// <summary>
+    /// ŒÂ¡È Ù–‘
+    /// </summary>
+    public enum ElementType
+    {
+        None,
+        Water,
+        Fire,
+        Thunder,
+        Wind,
+        Earth
+    }
+}

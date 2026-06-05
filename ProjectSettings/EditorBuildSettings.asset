@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/Migong01Scene.unity
+    guid: 8d10e9fed9b0aab4baf9cde360d4f7eb
+  - enabled: 1
+    path: Assets/Scenes/Battle01Scene.unity
+    guid: d744d9f604404554fadec68d6c42879f
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScene.unity
+    guid: 7cb508512148fe34a96865b14d9d014c
+  - enabled: 1
+    path: Assets/Scenes/Room02Scene.unity
+    guid: d472f720b9776f4458fb29a2313d62d8
+  - enabled: 1
+    path: Assets/Scenes/Room01Scene.unity
+    guid: ac339215e6d1c8b44b3eb77fcd3e0a9d
+  - enabled: 1
+    path: Assets/Scenes/Migong01Scene_pro.unity
+    guid: 0a2b08046172fac48a85208e8494281b
+  m_configObjects: {}
